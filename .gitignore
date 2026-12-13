@@ -1,0 +1,15 @@
+.fluxguard/
+node_modules/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.log
+*.partial
+/FluxGuard.exe
+/dist/*.zip
+/dist/*.app/
+/dist/SHA256SUMS.txt
+/state.json
+/state.previous.json
+/trend.json
